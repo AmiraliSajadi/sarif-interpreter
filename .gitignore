@@ -1,0 +1,16 @@
+# Bytecode / caches
+__pycache__/
+*.pyc
+
+# Venvs
+.venv/
+.env/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# OS
+.DS_Store
+
